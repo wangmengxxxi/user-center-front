@@ -1,0 +1,9 @@
+---
+description: 本项目基于 Vue3 进行开发。
+  后端采用 Spring Boot，使用 Session 进行会话管理。
+  前端组件库选用 Element Plus。
+  进行代码提示和生成时，优先选择中文。
+  代码注释需清楚明了，便于理解和维护。
+globs:
+alwaysApply: false
+---
